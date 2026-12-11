@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pirate Fish Aquaculture | L'Excellence de l'Aquaculture en Méditerranée — Téboulba, Tunisie</title>
+  <meta name="description" content="Pirate Fish Aquaculture — L'Excellence de l'aquaculture au-delà des horizons de la Méditerranée. Élevage offshore (45 ha, 2 500 t/an) de Loup de mer et Daurade royale à Téboulba, Tunisie. Pêché et livré le jour même 7j/7 en Tunisie et à l'Export." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/images/logo-piratefish.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo-box">
+        <img src="assets/images/logo-piratefish.png" alt="Pirate Fish Aquaculture" class="preloader-logo-img" />
+      </div>
+      <div class="preloader-sub">AQUACULTURE OFFSHORE • TÉBOULBA, TUNISIE</div>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- TOP ANNOUNCEMENT & UTILITY BAR (BOOTSTRAP 5 PRO STYLE) -->
+  <div class="top-bar d-none d-lg-block">
+    <div class="container-xxl d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <span class="live-pill">
+          <span class="pulse-dot"></span>
+          <span>WE EXPORT FRESH • 7J/7</span>
+        </span>
+        <span class="top-info-item">
+          <i class="bi bi-geo-alt-fill text-info"></i>
+          <span data-i18n="topbar.msg1">Ferme Offshore 45 Ha — Zone Fadhline, Téboulba 5080 (Monastir, Tunisie)</span>
+        </span>
+        <span class="top-sep">|</span>
+        <span class="top-info-item">
+          <i class="bi bi-box-seam-fill text-warning"></i>
+          <span data-i18n="topbar.msg2">Capacité 2 500 Tonnes/an • Pêché & Livré Jour J</span>
+        </span>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <a href="tel:+21673561373" class="top-contact-link">
+          <i class="bi bi-telephone-fill text-info"></i>
+          <span>(+216) 73 561 373</span>
+        </a>
+        <span class="top-sep">|</span>
+        <a href="mailto:contact@piratefish.com.tn" class="top-contact-link">
+          <i class="bi bi-envelope-fill text-info"></i>
+          <span>contact@piratefish.com.tn</span>
+        </a>
+        <div class="lang-switcher ms-2" role="group" aria-label="Langue">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODERN FLOATING BOOTSTRAP 5.3 PRO NAVBAR -->
+  <header class="pro-header-wrapper sticky-top" id="navbar">
+    <div class="container-xxl">
+      <nav class="navbar navbar-expand-xl pro-bootstrap-navbar" aria-label="Navigation principale">
+        <!-- OFFICIAL LOGO (SEAMLESS INTEGRATED WING) -->
+        <a class="navbar-brand pro-brand" href="#accueil" aria-label="Pirate Fish Aquaculture">
+          <img src="assets/images/logo-piratefish.png" alt="Pirate Fish Aquaculture" class="pro-logo-img" />
+        </a>
+
+        <!-- MOBILE ACTIONS & TOGGLER -->
+        <div class="d-flex align-items-center gap-2 d-xl-none">
+          <button type="button" class="pro-cart-btn position-relative" id="openDrawerBtnMobile" onclick="document.getElementById('openDrawerBtn').click()" aria-label="Panier Devis">
+            <i class="bi bi-bag-check-fill"></i>
+          </button>
+          <button class="navbar-toggler pro-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#pirateNavbarCollapse" aria-controls="pirateNavbarCollapse" aria-expanded="false" aria-label="Menu">
+            <i class="bi bi-list fs-3"></i>
+          </button>
+        </div>
+
+        <!-- COLLAPSIBLE BOOTSTRAP NAV LINKS + CTA -->
+        <div class="collapse navbar-collapse" id="pirateNavbarCollapse">
+          <ul class="navbar-nav mx-auto align-items-xl-center pro-nav-list" id="navMenu">
+            <li class="nav-item">
+              <a class="nav-link pro-nav-link active" href="#accueil">
+                <i class="bi bi-house-door nav-ico"></i>
+                <span data-i18n="nav.home">Accueil</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link pro-nav-link" href="#histoire">
+                <i class="bi bi-compass nav-ico"></i>
+                <span data-i18n="nav.story">Notre Ferme</span>
+              </a>
+            </li>
+            <!-- BOOTSTRAP DROPDOWN FOR PRODUCTS & CALIBERS -->
+            <li class="nav-item dropdown pro-dropdown">
+              <a class="nav-link pro-nav-link dropdown-toggle" href="#produits" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-water nav-ico"></i>
+                <span data-i18n="nav.products">Nos Produits</span>
+              </a>
+              <ul class="dropdown-menu pro-dropdown-menu shadow-lg">
+                <li>
+                  <a class="dropdown-item pro-drop-item" href="#produits" data-filter-trigger="all">
+                    <span class="drop-icon"><i class="bi bi-grid-fill"></i></span>
+                    <div>
+                      <strong>Catalogue Complet Mer Ouverte</strong>
+                      <small>Poissons entiers, sélection CHR & caisses export</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item pro-drop-item" href="#produits" data-filter-trigger="entier">
+                    <span class="drop-icon"><i class="bi bi-tsunami"></i></span>
+                    <div>
+                      <strong>Loup de Mer & Daurade Royale</strong>
+                      <small>Dicentrarchus labrax & Sparus aurata (200g à 1000g+)</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item pro-drop-item" href="#produits" data-filter-trigger="chr">
+                    <span class="drop-icon"><i class="bi bi-award-fill"></i></span>
+                    <div>
+                      <strong>Grands Calibres Gastronomie & Filetage</strong>
+                      <small>Spécimens haute mer 600g à +1kg</small>
+                    </div>
+                  </a>
+                </li>
+                <li><hr class="dropdown-divider border-secondary opacity-25" /></li>
+                <li>
+                  <a class="dropdown-item pro-drop-item" href="#csTabs">
+                    <span class="drop-icon text-warning"><i class="bi bi-sliders"></i></span>
+                    <div>
+                      <strong>Simulateur de Calibres (6 kg / 10 kg)</strong>
+                      <small>Calcul du nombre de pièces par caisse PSE</small>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link pro-nav-link" href="#qualite">
+                <i class="bi bi-shield-check nav-ico"></i>
+                <span data-i18n="nav.quality">Qualité</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link pro-nav-link" href="#export">
+                <i class="bi bi-airplane-engines nav-ico"></i>
+                <span data-i18n="nav.export">Export 7j/7</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link pro-nav-link" href="#galerie">
+                <i class="bi bi-images nav-ico"></i>
+                <span data-i18n="nav.gallery">Galerie</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link pro-nav-link" href="#contact">
+                <i class="bi bi-envelope-paper nav-ico"></i>
+                <span data-i18n="nav.contact">Contact</span>
+              </a>
+            </li>
+          </ul>
+
+          <!-- RIGHT ACTION CLUSTER (SINGLE LINE, COMPACT & MODERN) -->
+          <div class="d-flex align-items-center gap-2 ms-xl-2 mt-3 mt-xl-0 pro-nav-actions">
+            <!-- Mobile language pills -->
+            <div class="lang-switcher d-xl-none me-auto" role="group">
+              <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+              <button type="button" class="lang-btn" data-lang="en">EN</button>
+              <button type="button" class="lang-btn" data-lang="it">IT</button>
+              <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+            </div>
+
+            <!-- Cart / Devis Drawer Trigger -->
+            <button type="button" class="pro-cart-pill" id="openDrawerBtn" aria-label="Ouvrir le panier de devis B2B">
+              <i class="bi bi-bag-check-fill"></i>
+              <span data-i18n="nav.orderBox">Devis</span>
+              <span class="pro-cart-badge" id="cartCountBadge">1</span>
+            </button>
+
+            <!-- Primary CTA Button -->
+            <a href="#contact" class="pro-cta-btn">
+              <span data-i18n="nav.cta">Commander</span>
+              <i class="bi bi-arrow-up-right-circle-fill"></i>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         =================================================================== -->
+    <section class="hero-slider" id="accueil">
+      <!-- Underwater Animated Bubbles Canvas -->
+      <canvas id="oceanCanvas" class="ocean-canvas" aria-hidden="true"></canvas>
+
+      <!-- SLIDE 1 -->
+      <div class="hero-slide active" data-slide="0">
+        <div class="slide-bg" style="background-image: url('assets/images/hero-offshore-cages.png');"></div>
+        <div class="slide-overlay"></div>
+        <div class="container slide-container">
+          <div class="slide-content">
+            <div class="slide-kicker">
+              <span class="kicker-line"></span>
+              <span data-i18n="slide1.kicker">PIRATE FISH AQUACULTURE • TÉBOULBA, TUNISIE</span>
+            </div>
+            <h1 class="slide-title" data-i18n="slide1.title">
+              L’Excellence de l’Aquaculture au-delà des Horizons de la Méditerranée
+            </h1>
+            <p class="slide-desc" data-i18n="slide1.desc">
+              Au large de Téboulba (Zone Fadhline), nos 45 hectares de cages flottantes en mer ouverte bénéficient de courants marins continus et modérés, offrant une oxygénation naturelle 24h/24 et une qualité de chair incomparable.
+            </p>
+            <div class="slide-btns">
+              <a href="#produits" class="btn-hero-primary">
+                <span data-i18n="slide1.btn1">Découvrir Nos Poissons</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#histoire" class="btn-hero-glass">
+                <span class="play-ring">▶</span>
+                <span data-i18n="slide1.btn2">Explorer la Ferme Offshore</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="hero-slide" data-slide="1">
+        <div class="slide-bg" style="background-image: url('assets/images/loup-de-mer.png');"></div>
+        <div class="slide-overlay"></div>
+        <div class="container slide-container">
+          <div class="slide-content">
+            <div class="slide-kicker">
+              <span class="kicker-line"></span>
+              <span data-i18n="slide2.kicker">WE EXPORT FRESH • LOGISTIQUE 7J/7</span>
+            </div>
+            <h2 class="slide-title" data-i18n="slide2.title">
+              Des Délices Méditerranéens Fraîchement Livrés à Travers le Monde
+            </h2>
+            <p class="slide-desc" data-i18n="slide2.desc">
+              Loup de mer (Dicentrarchus labrax) et Daurade royale (Sparus aurata) : pêchés à l'aube, triés par calibre dans notre complexe frigorifique et expédiés le jour même vers nos clients en Tunisie et à l'international.
+            </p>
+            <div class="slide-btns">
+              <a href="#export" class="btn-hero-primary">
+                <span data-i18n="slide2.btn1">Réseau Export & Chaîne du Froid</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#contact" class="btn-hero-glass">
+                <span data-i18n="slide2.btn2">Demander une Cotation B2B</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="hero-slide" data-slide="2">
+        <div class="slide-bg" style="background-image: url('assets/images/quality-packaging.png');"></div>
+        <div class="slide-overlay"></div>
+        <div class="container slide-container">
+          <div class="slide-content">
+            <div class="slide-kicker">
+              <span class="kicker-line"></span>
+              <span data-i18n="slide3.kicker">TRAÇABILITÉ & CONTRÔLE ZOO-SANITAIRE</span>
+            </div>
+            <h2 class="slide-title" data-i18n="slide3.title">
+              35 Ans de Savoir-Faire Maritime & Une Maîtrise Sanitaire Absolue
+            </h2>
+            <p class="slide-desc" data-i18n="slide3.desc">
+              Depuis la sélection des alevins (3 à 5 g) jusqu'au conditionnement sur mesure en caisses isothermes, nos techniciens, nos plongeurs professionnels et notre vétérinaire veillent chaque jour à la pureté de notre production.
+            </p>
+            <div class="slide-btns">
+              <a href="#qualite" class="btn-hero-primary">
+                <span data-i18n="slide3.btn1">Nos Engagements Qualité</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#produits" class="btn-hero-glass">
+                <span data-i18n="slide3.btn2">Simuler Vos Calibres</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDER CONTROLS & PROGRESS DOTS -->
+      <div class="container slider-controls-bar">
+        <div class="slider-dots" id="sliderDots">
+          <button type="button" class="s-dot active" data-go="0">
+            <span class="dot-num">01</span>
+            <span class="dot-label" data-i18n="slider.dot1">Ferme Offshore 45 Ha</span>
+            <span class="dot-progress"></span>
+          </button>
+          <button type="button" class="s-dot" data-go="1">
+            <span class="dot-num">02</span>
+            <span class="dot-label" data-i18n="slider.dot2">We Export Fresh 7j/7</span>
+            <span class="dot-progress"></span>
+          </button>
+          <button type="button" class="s-dot" data-go="2">
+            <span class="dot-num">03</span>
+            <span class="dot-label" data-i18n="slider.dot3">Qualité & Traçabilité</span>
+            <span class="dot-progress"></span>
+          </button>
+        </div>
+
+        <div class="slider-arrows">
+          <button type="button" class="s-arrow" id="prevSlideBtn" aria-label="Slide précédent">←</button>
+          <button type="button" class="s-arrow" id="nextSlideBtn" aria-label="Slide suivant">→</button>
+        </div>
+      </div>
+
+      <!-- ANIMATED MULTI-LAYER OCEAN WAVE DIVIDER (BRIGHT SEAFOAM & WHITE) -->
+      <div class="ocean-waves-divider" aria-hidden="true">
+        <svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+          <defs>
+            <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+          </defs>
+          <g class="wave-parallax">
+            <use href="#gentle-wave" x="48" y="0" fill="rgba(186, 230, 253, 0.45)" />
+            <use href="#gentle-wave" x="48" y="3" fill="rgba(224, 242, 254, 0.72)" />
+            <use href="#gentle-wave" x="48" y="5" fill="rgba(240, 249, 255, 0.9)" />
+            <use href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ANIMATED KEY FIGURES / COUNTERS RIBBON
+         =================================================================== -->
+    <section class="counters-section">
+      <div class="container">
+        <div class="counters-grid">
+          <div class="counter-card reveal-up" style="--delay: 0.05s">
+            <div class="counter-icon-ring">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="counter-value-wrap">
+              <span class="counter-num" data-target="1990">0</span>
+            </div>
+            <h3 class="counter-label" data-i18n="counters.c1Title">Expertise Maritime</h3>
+            <p class="counter-text" data-i18n="counters.c1Desc">Plus de 35 ans dans la commercialisation nationale & internationale des produits de la mer</p>
+          </div>
+
+          <div class="counter-card reveal-up" style="--delay: 0.15s">
+            <div class="counter-icon-ring">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="counter-value-wrap">
+              <span class="counter-num" data-target="45">0</span>
+              <span class="counter-suffix">Ha</span>
+            </div>
+            <h3 class="counter-label" data-i18n="counters.c2Title">Ferme en Mer Ouverte</h3>
+            <p class="counter-text" data-i18n="counters.c2Desc">Concession offshore à Téboulba (Zone Fadhline) aux courants marins continus et modérés</p>
+          </div>
+
+          <div class="counter-card reveal-up" style="--delay: 0.25s">
+            <div class="counter-icon-ring">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </div>
+            <div class="counter-value-wrap">
+              <span class="counter-num" data-target="2500">0</span>
+              <span class="counter-suffix">T/an</span>
+            </div>
+            <h3 class="counter-label" data-i18n="counters.c3Title">Capacité de Production</h3>
+            <p class="counter-text" data-i18n="counters.c3Desc">Production annuelle de Loup de mer et Daurade royale en cages flottantes haute mer</p>
+          </div>
+
+          <div class="counter-card reveal-up" style="--delay: 0.35s">
+            <div class="counter-icon-ring">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="counter-value-wrap">
+              <span class="counter-num" data-target="100">0</span>
+              <span class="counter-suffix">% Jour J</span>
+            </div>
+            <h3 class="counter-label" data-i18n="counters.c4Title">Fraîcheur 7 Jours / 7</h3>
+            <p class="counter-text" data-i18n="counters.c4Desc">Un engagement absolu : poisson pêché, préparé, trié et livré le jour même</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         STORY & OFFSHORE FARM SHOWCASE (PARALLAX SPLIT & TIMELINE)
+         =================================================================== -->
+    <section class="section story-section" id="histoire">
+      <div class="container">
+        <div class="story-split">
+          <!-- LEFT VISUAL COMPOSITION -->
+          <div class="story-visual-col reveal-left">
+            <div class="story-img-main">
+              <img src="assets/images/hero-offshore-cages.png" alt="Cages flottantes offshore Pirate Fish à Téboulba" />
+              <div class="img-shine"></div>
+            </div>
+            <div class="story-img-secondary">
+              <img src="assets/images/quality-packaging.png" alt="Conditionnement et tri Pirate Fish Aquaculture" />
+            </div>
+            <div class="floating-experience-badge">
+              <span class="exp-years">35+</span>
+              <span class="exp-text" data-i18n="story.badgeText">Années d’Expérience Maritime & Halieutique</span>
+            </div>
+          </div>
+
+          <!-- RIGHT NARRATIVE & ANIMATED TABS -->
+          <div class="story-text-col reveal-right">
+            <div class="sec-eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span data-i18n="story.tag">NOTRE HISTOIRE & SITE D’ÉLEVAGE</span>
+            </div>
+            <h2 class="sec-title" data-i18n="story.title">
+              Née de la Passion de la Mer, Élevée au Large de Téboulba
+            </h2>
+            <p class="sec-lead" data-i18n="story.lead">
+              Fondée par un groupe d’investisseurs issus du monde maritime — actifs dans la commercialisation nationale et internationale des produits de la mer depuis <strong>1990</strong> et dans l’aquaculture depuis <strong>2010</strong> — <strong>Pirate Fish Aquaculture</strong> incarne l’alliance de la tradition halieutique tunisienne et de l’innovation offshore.
+            </p>
+
+            <!-- INTERACTIVE STORY PILLARS TABS -->
+            <div class="story-tabs-nav" role="tablist">
+              <button type="button" class="st-tab active" data-st="site" data-i18n="story.tab1">Site Offshore Téboulba</button>
+              <button type="button" class="st-tab" data-st="currents" data-i18n="story.tab2">Courants & Bien-Être</button>
+              <button type="button" class="st-tab" data-st="vision" data-i18n="story.tab3">Marché & Export</button>
+            </div>
+
+            <div class="story-tab-content active" id="st-site">
+              <p data-i18n="story.tab1Text">
+                Notre ferme aquacole s'étend sur <strong>45 hectares en mer ouverte</strong> dans la Zone Fadhline à Téboulba (Gouvernorat de Monastir). Équipée de cages flottantes offshore de dernière génération, elle offre une capacité annuelle de <strong>2 500 tonnes</strong> tout en respectant des densités d'élevage faibles et durables.
+              </p>
+            </div>
+            <div class="story-tab-content" id="st-currents">
+              <p data-i18n="story.tab2Text">
+                Le site de Téboulba a été stratégiquement sélectionné pour ses <strong>courants d’eau continus et modérés</strong>. Cette dynamique marine assure une oxygénation optimale et un effort de nage naturel permanent, donnant à nos Loups de mer et Daurades royales une chair ferme, saine et savoureuse.
+              </p>
+            </div>
+            <div class="story-tab-content" id="st-vision">
+              <p data-i18n="story.tab3Text">
+                Grâce à notre complexe frigorifique intégré et notre flotte logistique opérationnelle <strong>7 jours sur 7</strong>, nous servons quotidiennement les grossistes, poissonneries, restaurateurs et importateurs internationaux avec une fraîcheur garantie Jour J.
+              </p>
+            </div>
+
+            <div class="story-features-grid">
+              <div class="sf-item">
+                <span class="sf-check">✓</span>
+                <div>
+                  <strong data-i18n="story.f1Title">Alevins Certifiés (3 à 5 g)</strong>
+                  <span data-i18n="story.f1Sub">Issus de géniteurs sélectionnés avec traçabilité totale</span>
+                </div>
+              </div>
+              <div class="sf-item">
+                <span class="sf-check">✓</span>
+                <div>
+                  <strong data-i18n="story.f2Title">Équipe de Plongeurs Quotidienne</strong>
+                  <span data-i18n="story.f2Sub">Inspection & nettoyage des filets contre le fouling</span>
+                </div>
+              </div>
+              <div class="sf-item">
+                <span class="sf-check">✓</span>
+                <div>
+                  <strong data-i18n="story.f3Title">Suivi Vétérinaire & Labos</strong>
+                  <span data-i18n="story.f3Sub">Analyses régulières sur chaque cage d'élevage</span>
+                </div>
+              </div>
+              <div class="sf-item">
+                <span class="sf-check">✓</span>
+                <div>
+                  <strong data-i18n="story.f4Title">Tri & Emballage sur Mesure</strong>
+                  <span data-i18n="story.f4Sub">Calibres et poids par caisse selon cahier des charges</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PRODUCTS & INTERACTIVE B2B BOUTIQUE (HANCHIA FISH STOREFRONT STYLE)
+         =================================================================== -->
+    <section class="section products-section" id="produits">
+      <div class="container">
+        <div class="sec-header-center reveal-up">
+          <div class="sec-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="products.tag">GAMME MÉDITERRANÉENNE & BOUTIQUE B2B</span>
+          </div>
+          <h2 class="sec-title" data-i18n="products.title">Nos Produits de la Mer Fraîchement Pêchés</h2>
+          <p class="sec-subtitle" data-i18n="products.subtitle">
+            Sélectionnez votre espèce, votre présentation (poisson entier ou préparation) et votre calibre commercial pour l'ajouter directement à votre panier de cotation.
+          </p>
+
+          <!-- CATEGORY FILTER PILLS -->
+          <div class="product-filters" id="productFilters">
+            <button type="button" class="pf-btn active" data-filter="all" data-i18n="products.filterAll">Tous nos Produits</button>
+            <button type="button" class="pf-btn" data-filter="entier" data-i18n="products.filterWhole">Poissons Entiers (Mer Ouverte)</button>
+            <button type="button" class="pf-btn" data-filter="chr" data-i18n="products.filterCHR">Sélection Restauration & Filetage</button>
+            <button type="button" class="pf-btn" data-filter="export" data-i18n="products.filterExport">Caisses Export (6 kg / 10 kg)</button>
+          </div>
+        </div>
+
+        <!-- ANIMATED 3D PRODUCT SHOWCASE GRID -->
+        <div class="products-showcase-grid" id="productsGrid">
+          <!-- PRODUCT 1: LOUP DE MER ENTIER -->
+          <article class="prod-card reveal-up" data-category="entier export" style="--delay: 0.05s">
+            <div class="prod-media">
+              <img src="assets/images/loup-de-mer.png" alt="Loup de Mer (Bar Européen - Dicentrarchus labrax)" class="prod-img" />
+              <div class="prod-overlay-badges">
+                <span class="p-badge-aqua">Dicentrarchus labrax</span>
+                <span class="p-badge-gold" data-i18n="products.freshDay">Pêche Jour J</span>
+              </div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-head">
+                <h3 class="prod-title" data-i18n="products.p1Title">Loup de Mer (Bar Européen) — Entier</h3>
+                <span class="prod-translations">Sea Bass • Branzino / Spigola • قاروص</span>
+              </div>
+              <p class="prod-desc" data-i18n="products.p1Desc">
+                Élevé en mer ouverte dans les courants continus de Téboulba. Robe argentée brillante, chair blanche ferme et pauvre en lipides.
+              </p>
+
+              <!-- INTERACTIVE CALIBER SELECTOR INSIDE CARD -->
+              <div class="prod-caliber-picker">
+                <span class="picker-label" data-i18n="products.pickCaliber">Choisir le calibre :</span>
+                <div class="cal-pills" data-prod-id="loup-entier">
+                  <button type="button" class="cal-pill" data-cal="200-300g">200-300g</button>
+                  <button type="button" class="cal-pill active" data-cal="300-400g">300-400g</button>
+                  <button type="button" class="cal-pill" data-cal="400-600g">400-600g</button>
+                  <button type="button" class="cal-pill" data-cal="600-800g">600-800g</button>
+                  <button type="button" class="cal-pill" data-cal="800-1000g">800-1000g</button>
+                  <button type="button" class="cal-pill" data-cal="1000g+">1000g+</button>
+                </div>
+              </div>
+
+              <div class="prod-meta-row">
+                <div class="pm-box">
+                  <span data-i18n="products.packaging">Conditionnement</span>
+                  <strong>Caisse PSE 6 kg / 10 kg</strong>
+                </div>
+                <div class="pm-box">
+                  <span data-i18n="products.temp">Température</span>
+                  <strong>0°C à +2°C (Glace écaille)</strong>
+                </div>
+              </div>
+
+              <div class="prod-footer-actions">
+                <button type="button" class="btn-add-order" data-name="Loup de Mer Entier" data-prod-ref="loup-entier">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  <span data-i18n="products.addBtn">Ajouter au Panier Devis</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUCT 2: DAURADE ROYALE ENTIÈRE -->
+          <article class="prod-card reveal-up" data-category="entier export" style="--delay: 0.15s">
+            <div class="prod-media">
+              <img src="assets/images/daurade-royale.png" alt="Daurade Royale (Sparus aurata)" class="prod-img" />
+              <div class="prod-overlay-badges">
+                <span class="p-badge-aqua">Sparus aurata</span>
+                <span class="p-badge-gold" data-i18n="products.freshDay">Pêche Jour J</span>
+              </div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-head">
+                <h3 class="prod-title" data-i18n="products.p2Title">Daurade Royale — Entière</h3>
+                <span class="prod-translations">Gilthead Seabream • Orata • ورقة / دنيس</span>
+              </div>
+              <p class="prod-desc" data-i18n="products.p2Desc">
+                Couronne dorée distinctive et reflets métalliques. Chair fine et savoureuse nourrie sainement au large de Monastir.
+              </p>
+
+              <div class="prod-caliber-picker">
+                <span class="picker-label" data-i18n="products.pickCaliber">Choisir le calibre :</span>
+                <div class="cal-pills" data-prod-id="daurade-entiere">
+                  <button type="button" class="cal-pill" data-cal="200-300g">200-300g</button>
+                  <button type="button" class="cal-pill active" data-cal="300-400g">300-400g</button>
+                  <button type="button" class="cal-pill" data-cal="400-600g">400-600g</button>
+                  <button type="button" class="cal-pill" data-cal="600-800g">600-800g</button>
+                  <button type="button" class="cal-pill" data-cal="800-1000g">800-1000g</button>
+                  <button type="button" class="cal-pill" data-cal="1000g+">1000g+</button>
+                </div>
+              </div>
+
+              <div class="prod-meta-row">
+                <div class="pm-box">
+                  <span data-i18n="products.packaging">Conditionnement</span>
+                  <strong>Caisse PSE 6 kg / 10 kg</strong>
+                </div>
+                <div class="pm-box">
+                  <span data-i18n="products.temp">Température</span>
+                  <strong>0°C à +2°C (Glace écaille)</strong>
+                </div>
+              </div>
+
+              <div class="prod-footer-actions">
+                <button type="button" class="btn-add-order" data-name="Daurade Royale Entière" data-prod-ref="daurade-entiere">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  <span data-i18n="products.addBtn">Ajouter au Panier Devis</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUCT 3: SÉLECTION GRANDS CALIBRES GASTRONOMIE & FILETAGE -->
+          <article class="prod-card reveal-up" data-category="chr export" style="--delay: 0.25s">
+            <div class="prod-media">
+              <img src="assets/images/loup-de-mer.png" alt="Grands Calibres Gastronomie & Hôtellerie Loup et Daurade" class="prod-img" />
+              <div class="prod-overlay-badges">
+                <span class="p-badge-aqua">Sélection CHR & Filetage</span>
+                <span class="p-badge-gold">600g à 1000g+</span>
+              </div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-head">
+                <h3 class="prod-title" data-i18n="products.p3Title">Grands Calibres Restauration & Filetage</h3>
+                <span class="prod-translations">Haute Gastronomie • Hôtellerie 5* • Export</span>
+              </div>
+              <p class="prod-desc" data-i18n="products.p3Desc">
+                Spécimens de haute mer (600g à +1kg) élevés sur cycle long à Téboulba, idéaux pour la découpe en filets nobles ou la cuisson en croûte de sel.
+              </p>
+
+              <div class="prod-caliber-picker">
+                <span class="picker-label" data-i18n="products.pickCaliber">Choisir le calibre :</span>
+                <div class="cal-pills" data-prod-id="grands-calibres">
+                  <button type="button" class="cal-pill active" data-cal="600-800g">600-800g</button>
+                  <button type="button" class="cal-pill" data-cal="800-1000g">800-1000g</button>
+                  <button type="button" class="cal-pill" data-cal="1000g+">1000g+ (Royal)</button>
+                </div>
+              </div>
+
+              <div class="prod-meta-row">
+                <div class="pm-box">
+                  <span data-i18n="products.packaging">Conditionnement</span>
+                  <strong>Caisse 10 kg sur mesure</strong>
+                </div>
+                <div class="pm-box">
+                  <span data-i18n="products.temp">Destination</span>
+                  <strong>CHR, Grossistes & Export</strong>
+                </div>
+              </div>
+
+              <div class="prod-footer-actions">
+                <button type="button" class="btn-add-order" data-name="Sélection Grands Calibres CHR (Loup/Daurade)" data-prod-ref="grands-calibres">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  <span data-i18n="products.addBtn">Ajouter au Panier Devis</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- INTERACTIVE CALIBER SIMULATOR BAR -->
+        <div class="caliber-simulator-card reveal-up">
+          <div class="cs-left">
+            <span class="cs-kicker" data-i18n="caliber.kicker">GUIDE TECHNIQUE DE CALIBRAGE & CONDITIONNEMENT</span>
+            <h3 class="cs-title" data-i18n="caliber.title">Simulateur de Rendement par Caisse (6 kg & 10 kg)</h3>
+            <div class="cs-tabs" id="csTabs">
+              <button type="button" class="cs-tab" data-cal="200-300g">200 – 300 g</button>
+              <button type="button" class="cs-tab active" data-cal="300-400g">300 – 400 g</button>
+              <button type="button" class="cs-tab" data-cal="400-600g">400 – 600 g</button>
+              <button type="button" class="cs-tab" data-cal="600-800g">600 – 800 g</button>
+              <button type="button" class="cs-tab" data-cal="800-1000g">800 – 1000 g</button>
+              <button type="button" class="cs-tab" data-cal="1000g+">1000 g +</button>
+            </div>
+          </div>
+
+          <div class="cs-right" id="csOutput">
+            <div class="cs-stat">
+              <span>Segment Marché</span>
+              <strong id="csSegment">Standard Portion • Restauration & GMS</strong>
+            </div>
+            <div class="cs-stat">
+              <span>Caisse Polystyrène 6 kg</span>
+              <strong id="csBox6">15 à 20 poissons / caisse</strong>
+            </div>
+            <div class="cs-stat">
+              <span>Caisse Polystyrène 10 kg</span>
+              <strong id="csBox10">25 à 33 poissons / caisse</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         AQUACULTURE, ZOO-SANITARY & SUSTAINABILITY PROCESS
+         =================================================================== -->
+    <section class="section quality-section" id="qualite">
+      <div class="container">
+        <div class="sec-header-center reveal-up">
+          <div class="sec-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="quality.tag">AQUACULTURE DURABLE & EXIGENCES ZOO-SANITAIRES</span>
+          </div>
+          <h2 class="sec-title" data-i18n="quality.title">Un Cycle d’Élevage Rigoureusement Contrôlé 365 Jours/An</h2>
+          <p class="sec-subtitle" data-i18n="quality.subtitle">
+            Chez Pirate Fish Aquaculture, l’état zoo-sanitaire et le respect de l’écosystème marin méditerranéen sont au cœur de chaque opération quotidienne.
+          </p>
+        </div>
+
+        <div class="process-steps-grid">
+          <div class="process-card reveal-up" style="--delay: 0.05s">
+            <div class="p-step-header">
+              <span class="p-step-num">01</span>
+              <div class="p-step-icon">🧬</div>
+            </div>
+            <h3 data-i18n="quality.s1Title">Géniteurs Sélectionnés & Alevins (3–5 g)</h3>
+            <p data-i18n="quality.s1Desc">
+              Nos alevins proviennent d’écloseries certifiées respectant les normes internationales de traçabilité. Ils sont introduits dans nos cages flottantes entre <strong>3 et 5 grammes</strong> avec des filets à petites mailles adaptées.
+            </p>
+          </div>
+
+          <div class="process-card reveal-up" style="--delay: 0.15s">
+            <div class="p-step-header">
+              <span class="p-step-num">02</span>
+              <div class="p-step-icon">🤿</div>
+            </div>
+            <h3 data-i18n="quality.s2Title">Plongeurs Quotidien & Propreté des Filets</h3>
+            <p data-i18n="quality.s2Desc">
+              Nos plongeurs professionnels inspectent chaque jour les cages sous-marines à Téboulba. En cas de croissance de <em>fouling</em> (salissures marines), les filets sont immédiatement nettoyés ou remplacés.
+            </p>
+          </div>
+
+          <div class="process-card reveal-up" style="--delay: 0.25s">
+            <div class="p-step-header">
+              <span class="p-step-num">03</span>
+              <div class="p-step-icon">🔬</div>
+            </div>
+            <h3 data-i18n="quality.s3Title">Suivi Vétérinaire & Analyses Labo</h3>
+            <p data-i18n="quality.s3Desc">
+              Observation quotidienne du comportement et de l'activité des poissons par nos techniciens. Prélèvements réguliers dans chaque cage analysés par des laboratoires conventionnés et notre vétérinaire privé.
+            </p>
+          </div>
+
+          <div class="process-card reveal-up" style="--delay: 0.35s">
+            <div class="p-step-header">
+              <span class="p-step-num">04</span>
+              <div class="p-step-icon">❄️</div>
+            </div>
+            <h3 data-i18n="quality.s4Title">Complexe Frigorifique & Tri sur Mesure</h3>
+            <p data-i18n="quality.s4Desc">
+              Dès la pêche, contrôle strict de la température (0°C à +2°C) et de la fraîcheur au complexe frigorifique. Tri et conditionnement rigoureux selon les calibres et le poids par caisse demandés par chaque client.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         "WE EXPORT FRESH" — INTERNATIONAL LOGISTICS & COLD CHAIN HUB
+         =================================================================== -->
+    <section class="section export-section" id="export">
+      <div class="container">
+        <div class="export-grid">
+          <div class="export-info reveal-left">
+            <div class="sec-eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span data-i18n="export.tag">WE EXPORT FRESH • LOGISTIQUE 7J/7</span>
+            </div>
+            <h2 class="sec-title" data-i18n="export.title">
+              Pêché, Préparé et Expédié le Jour Même en Tunisie & à l’International
+            </h2>
+            <p class="sec-lead" data-i18n="export.lead">
+              Grâce à notre complexe frigorifique de Téboulba et notre logistique opérationnelle <strong>7 jours sur 7</strong>, Pirate Fish Aquaculture garantit une fraîcheur maximale aux grossistes, centrales d'achat, restaurateurs et importateurs.
+            </p>
+
+            <div class="export-highlights">
+              <div class="eh-box">
+                <span class="eh-val">Jour J</span>
+                <span class="eh-lbl" data-i18n="export.h1">Pêche, tri & départ le jour même</span>
+              </div>
+              <div class="eh-box">
+                <span class="eh-val">7j / 7</span>
+                <span class="eh-lbl" data-i18n="export.h2">Expéditions continues toute la semaine</span>
+              </div>
+              <div class="eh-box">
+                <span class="eh-val">0° – 2°C</span>
+                <span class="eh-lbl" data-i18n="export.h3">Chaîne du froid ininterrompue</span>
+              </div>
+            </div>
+
+            <div class="export-destinations-pills">
+              <span class="dest-pill">🇹🇳 Marché National Tunisien</span>
+              <span class="dest-pill">🇮🇹 Italie (Branzino & Orata)</span>
+              <span class="dest-pill">🇫🇷 France & Europe</span>
+              <span class="dest-pill">🇪🇸 Espagne & Méditerranée</span>
+              <span class="dest-pill">🌍 Moyen-Orient & Export</span>
+            </div>
+          </div>
+
+          <!-- ANIMATED RADAR / ROUTE MAP CARD -->
+          <div class="export-map-card reveal-right">
+            <div class="radar-header">
+              <span class="radar-status"><span class="pulse-dot"></span> HUB LOGISTIQUE TÉBOULBA (MONASTIR)</span>
+              <span class="radar-coords">35°38'N, 10°58'E</span>
+            </div>
+
+            <div class="radar-visual">
+              <svg viewBox="0 0 500 340" class="export-routes-svg" fill="none">
+                <!-- Background Grid -->
+                <circle cx="250" cy="230" r="45" stroke="rgba(56,189,248,0.25)" stroke-dasharray="4 4"/>
+                <circle cx="250" cy="230" r="105" stroke="rgba(56,189,248,0.18)" stroke-dasharray="4 4"/>
+                <circle cx="250" cy="230" r="175" stroke="rgba(56,189,248,0.12)" stroke-dasharray="4 4"/>
+
+                <!-- Animated Export Arcs from Téboulba (250, 230) -->
+                <path class="route-arc" d="M250 230 Q 255 150 270 110" stroke="url(#arcGold)" stroke-width="2.5"/>
+                <path class="route-arc" d="M250 230 Q 190 130 165 80" stroke="url(#arcAqua)" stroke-width="2.5"/>
+                <path class="route-arc" d="M250 230 Q 130 155 85 130" stroke="url(#arcAqua)" stroke-width="2.5"/>
+                <path class="route-arc" d="M250 230 Q 340 165 415 175" stroke="url(#arcGold)" stroke-width="2.5"/>
+                <path class="route-arc" d="M250 230 Q 225 205 220 190" stroke="#34D399" stroke-width="2.5"/>
+
+                <!-- Destination Nodes -->
+                <!-- Téboulba Hub -->
+                <circle cx="250" cy="230" r="9" fill="#F59E0B"/>
+                <circle cx="250" cy="230" r="18" stroke="#F59E0B" stroke-width="2" class="ping-circle"/>
+                <text x="250" y="258" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">TÉBOULBA (TUNISIE)</text>
+
+                <!-- Tunis / Sousse -->
+                <circle cx="220" cy="190" r="5" fill="#34D399"/>
+                <text x="172" y="194" fill="#A7F3D0" font-size="11" font-weight="600">Tunis & Sahel</text>
+
+                <!-- Rome / Milan -->
+                <circle cx="270" cy="110" r="6" fill="#38BDF8"/>
+                <text x="270" y="95" fill="#E0F2FE" font-size="11" font-weight="700" text-anchor="middle">Italie (Rome / Milan)</text>
+
+                <!-- Marseille / Paris -->
+                <circle cx="165" cy="80" r="6" fill="#38BDF8"/>
+                <text x="165" y="65" fill="#E0F2FE" font-size="11" font-weight="700" text-anchor="middle">France (Marseille / Rungis)</text>
+
+                <!-- Madrid / Barcelona -->
+                <circle cx="85" cy="130" r="6" fill="#38BDF8"/>
+                <text x="85" y="114" fill="#E0F2FE" font-size="11" font-weight="700" text-anchor="middle">Espagne (Barcelone)</text>
+
+                <!-- Middle East / Gulf -->
+                <circle cx="415" cy="175" r="6" fill="#F59E0B"/>
+                <text x="415" y="158" fill="#FDE68A" font-size="11" font-weight="700" text-anchor="middle">Export MENA & Golfe</text>
+
+                <defs>
+                  <linearGradient id="arcGold" x1="250" y1="230" x2="415" y2="110" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#F59E0B"/>
+                    <stop offset="1" stop-color="#38BDF8"/>
+                  </linearGradient>
+                  <linearGradient id="arcAqua" x1="250" y1="230" x2="100" y2="80" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38BDF8"/>
+                    <stop offset="1" stop-color="#34D399"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <div class="radar-footer">
+              <span>Conditionnement Export : Caisses PSE isothermes 6 kg / 10 kg sous glace écaille</span>
+              <a href="#contact" class="radar-cta">Planifier un Envoi →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         INTERACTIVE GALLERY & LIGHTBOX SECTION
+         =================================================================== -->
+    <section class="section gallery-section" id="galerie">
+      <div class="container">
+        <div class="sec-header-center reveal-up">
+          <div class="sec-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="gallery.tag">IMMERSION EN MER & AU COMPLEXE FRIGORIFIQUE</span>
+          </div>
+          <h2 class="sec-title" data-i18n="gallery.title">Galerie Pirate Fish Aquaculture</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-wide reveal-up" data-lightbox="assets/images/hero-offshore-cages.png" data-caption="Ferme aquacole offshore de 45 hectares en mer ouverte à Téboulba (Zone Fadhline)">
+            <img src="assets/images/hero-offshore-cages.png" alt="Ferme offshore Téboulba" />
+            <div class="gallery-hover">
+              <span class="g-tag">Mer Ouverte • 45 Hectares</span>
+              <h4>Cages Flottantes Offshore à Téboulba</h4>
+              <span class="g-zoom">🔍 Agrandir</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-up" data-lightbox="assets/images/loup-de-mer.png" data-caption="Loup de Mer (Dicentrarchus labrax) fraîchement pêché et glacé">
+            <img src="assets/images/loup-de-mer.png" alt="Loup de mer Pirate Fish" />
+            <div class="gallery-hover">
+              <span class="g-tag">Dicentrarchus labrax</span>
+              <h4>Loup de Mer (Bar Européen)</h4>
+              <span class="g-zoom">🔍 Agrandir</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-up" data-lightbox="assets/images/daurade-royale.png" data-caption="Daurade Royale (Sparus aurata) élevée dans les courants continus de Monastir">
+            <img src="assets/images/daurade-royale.png" alt="Daurade royale Pirate Fish" />
+            <div class="gallery-hover">
+              <span class="g-tag">Sparus aurata</span>
+              <h4>Daurade Royale de Méditerranée</h4>
+              <span class="g-zoom">🔍 Agrandir</span>
+            </div>
+          </div>
+
+          <div class="gallery-item gallery-wide reveal-up" data-lightbox="assets/images/quality-packaging.png" data-caption="Complexe frigorifique : contrôle température, tri par calibre et conditionnement en caisses isothermes">
+            <img src="assets/images/quality-packaging.png" alt="Complexe frigorifique et conditionnement" />
+            <div class="gallery-hover">
+              <span class="g-tag">Chaîne du Froid 0°C – 2°C</span>
+              <h4>Complexe Frigorifique, Tri & Conditionnement Export</h4>
+              <span class="g-zoom">🔍 Agrandir</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT & B2B QUOTATION SECTION
+         =================================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="sec-header-center reveal-up">
+          <div class="sec-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="contact.tag">SERVICE COMMERCIAL & EXPORT B2B</span>
+          </div>
+          <h2 class="sec-title" data-i18n="contact.title">Contactez Pirate Fish Aquaculture ou Demandez un Devis</h2>
+          <p class="sec-subtitle" data-i18n="contact.subtitle">
+            Grossistes, poissonneries, restaurateurs et importateurs : configurez votre commande ou contactez directement notre direction à Téboulba.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- B2B FORM -->
+          <div class="contact-form-panel reveal-left">
+            <form id="b2bForm" novalidate>
+              <div class="f-grid-2">
+                <div class="f-field">
+                  <label for="fCompany" data-i18n="form.company">Société / Établissement *</label>
+                  <input type="text" id="fCompany" required placeholder="Ex: Mediterranean Seafood Import" />
+                </div>
+                <div class="f-field">
+                  <label for="fProfile" data-i18n="form.profile">Votre Activité *</label>
+                  <select id="fProfile">
+                    <option value="Grossiste / Marché de Gros">Grossiste / Marché de Gros</option>
+                    <option value="Importateur / Export International">Importateur / Export International</option>
+                    <option value="Restaurant / Hôtellerie (CHR)">Restaurant / Hôtellerie (CHR)</option>
+                    <option value="Poissonnerie / GMS">Poissonnerie / Grande Distribution</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="f-grid-3">
+                <div class="f-field">
+                  <label for="fName" data-i18n="form.name">Nom & Prénom *</label>
+                  <input type="text" id="fName" required placeholder="Votre nom" />
+                </div>
+                <div class="f-field">
+                  <label for="fEmail" data-i18n="form.email">Email Professionnel *</label>
+                  <input type="email" id="fEmail" required placeholder="contact@societe.com" />
+                </div>
+                <div class="f-field">
+                  <label for="fPhone" data-i18n="form.phone">Téléphone / WhatsApp *</label>
+                  <input type="tel" id="fPhone" required placeholder="+216 / +33 / +39..." />
+                </div>
+              </div>
+
+              <div class="f-grid-4">
+                <div class="f-field">
+                  <label for="fSpecies" data-i18n="form.species">Produit</label>
+                  <select id="fSpecies">
+                    <option value="Loup de Mer Entier">Loup de Mer (Bar)</option>
+                    <option value="Daurade Royale Entière">Daurade Royale</option>
+                    <option value="Commande Mixte (Loup + Daurade)">Mixte (Loup + Daurade)</option>
+                    <option value="Sélection Grands Calibres CHR">Grands Calibres CHR (+600g)</option>
+                  </select>
+                </div>
+                <div class="f-field">
+                  <label for="fCaliber" data-i18n="form.caliber">Calibre</label>
+                  <select id="fCaliber">
+                    <option value="200-300g">200 – 300 g</option>
+                    <option value="300-400g" selected>300 – 400 g</option>
+                    <option value="400-600g">400 – 600 g</option>
+                    <option value="600-800g">600 – 800 g</option>
+                    <option value="800-1000g">800 – 1000 g</option>
+                    <option value="1000g+">1000 g +</option>
+                  </select>
+                </div>
+                <div class="f-field">
+                  <label for="fBox" data-i18n="form.box">Caisse</label>
+                  <select id="fBox">
+                    <option value="Caisse 6 kg">Caisse 6 kg</option>
+                    <option value="Caisse 10 kg">Caisse 10 kg</option>
+                    <option value="Sur mesure">Sur mesure</option>
+                  </select>
+                </div>
+                <div class="f-field">
+                  <label for="fVolume" data-i18n="form.volume">Quantité (kg)</label>
+                  <input type="number" id="fVolume" value="500" min="50" step="50" />
+                </div>
+              </div>
+
+              <div class="f-grid-2">
+                <div class="f-field">
+                  <label for="fDestination" data-i18n="form.dest">Ville / Pays de Livraison *</label>
+                  <input type="text" id="fDestination" required placeholder="Ex: Tunis, Sousse, Rome, Marseille..." />
+                </div>
+                <div class="f-field">
+                  <label for="fFreq" data-i18n="form.freq">Fréquence</label>
+                  <select id="fFreq">
+                    <option value="Approvisionnement Hebdomadaire">Approvisionnement Hebdomadaire</option>
+                    <option value="Livraison Quotidienne 7j/7">Livraison Quotidienne (7j/7)</option>
+                    <option value="Commande Ponctuelle">Commande Ponctuelle</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="f-field">
+                <label for="fNotes" data-i18n="form.notes">Spécifications ou sélection du Panier Devis</label>
+                <textarea id="fNotes" rows="3" placeholder="Détails de votre commande, répartition des calibres, Incoterm..."></textarea>
+              </div>
+
+              <div class="form-summary-banner" id="formSummaryBanner">
+                <div>
+                  <span class="fs-kicker">ESTIMATION AUTOMATIQUE DU CONDITIONNEMENT</span>
+                  <strong id="fsCalculatedText">Loup de Mer Entier • Calibre 300-400g • 500 kg (~84 caisses de 6 kg)</strong>
+                </div>
+                <span class="fs-badge">Expédition Jour J</span>
+              </div>
+
+              <div class="f-actions">
+                <button type="submit" class="btn-hero-primary">
+                  <span data-i18n="form.submit">Envoyer la Demande de Devis</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+                <button type="button" class="btn-hero-glass" id="copyOrderBtn">
+                  <span data-i18n="form.copy">Copier pour WhatsApp / Email</span>
+                </button>
+              </div>
+
+              <div class="form-status-msg" id="formStatusMsg" hidden></div>
+            </form>
+          </div>
+
+          <!-- CONTACT INFO & MAP -->
+          <aside class="contact-info-panel reveal-right">
+            <div class="ci-card">
+              <span class="ci-tag">SIÈGE SOCIAL & FERME OFFSHORE</span>
+              <h3>Pirate Fish Aquaculture</h3>
+              <p class="ci-sub">
+                Zone Fadhline, Téboulba 5080 — Gouvernorat de Monastir, Tunisie.
+              </p>
+
+              <div class="ci-items">
+                <div class="ci-item">
+                  <span class="ci-ico">📍</span>
+                  <div>
+                    <strong>Adresse</strong>
+                    <span>Zone Fadhline, Téboulba 5080, Monastir, Tunisie</span>
+                  </div>
+                </div>
+                <div class="ci-item">
+                  <span class="ci-ico">📞</span>
+                  <div>
+                    <strong>Téléphone Direction & Commercial</strong>
+                    <a href="tel:+21673561373">(+216) 73 561 373</a>
+                  </div>
+                </div>
+                <div class="ci-item">
+                  <span class="ci-ico">📠</span>
+                  <div>
+                    <strong>Fax</strong>
+                    <span>(+216) 73 561 374</span>
+                  </div>
+                </div>
+                <div class="ci-item">
+                  <span class="ci-ico">✉️</span>
+                  <div>
+                    <strong>Email Commercial & Export</strong>
+                    <a href="mailto:contact@piratefish.com.tn">contact@piratefish.com.tn</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ci-map">
+                <iframe
+                  title="Localisation Pirate Fish Aquaculture Téboulba"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=10.935%2C35.625%2C11.015%2C35.685&amp;layer=mapnik&amp;marker=35.655%2C10.975"
+                  loading="lazy">
+                </iframe>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- INTERACTIVE B2B ORDER DRAWER (LIKE HANCHIA STORE CART) -->
+  <div class="order-drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="order-drawer" id="orderDrawer" aria-label="Panier de Devis B2B">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-kicker">SÉLECTION B2B & EXPORT</span>
+        <h3>Votre Panier de Cotation</h3>
+      </div>
+      <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Fermer">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerItemsList"></div>
+    <div class="drawer-footer">
+      <button type="button" class="btn-hero-primary btn-full" id="applyCartToFormBtn">
+        Transférer vers le Formulaire de Devis →
+      </button>
+    </div>
+  </aside>
+
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightboxModal" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fermer">✕</button>
+    <img src="" alt="" id="lightboxImg" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- FLOATING QUICK CALL / WHATSAPP ACTION -->
+  <a href="tel:+21673561373" class="floating-contact-fab" aria-label="Appeler Pirate Fish Aquaculture">
+    <span class="fab-pulse"></span>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span class="fab-label">(+216) 73 561 373</span>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="f-col-brand">
+        <a href="#accueil" class="brand">
+          <div class="brand-logo-pill footer-logo-pill">
+            <img src="assets/images/logo-piratefish.png" alt="Pirate Fish Aquaculture Logo" class="site-logo-img" />
+          </div>
+        </a>
+        <p class="f-desc">
+          L’Excellence de l’aquaculture au-delà des horizons de la Méditerranée. Élevage en cages flottantes offshore (45 ha, 2 500 tonnes/an) de Loup de mer et Daurade royale à Téboulba, Monastir, Tunisie.
+        </p>
+      </div>
+
+      <div class="f-col-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#histoire">Historique & Ferme (45 ha)</a></li>
+          <li><a href="#produits">Nos Produits & Calibres</a></li>
+          <li><a href="#qualite">Exigences Zoo-Sanitaires</a></li>
+          <li><a href="#export">We Export Fresh (7j/7)</a></li>
+          <li><a href="#galerie">Galerie Photos</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col-contact">
+        <h4>Coordonnées</h4>
+        <p>📍 Zone Fadhline, Téboulba 5080, Monastir, Tunisie</p>
+        <p>📞 Tél : <a href="tel:+21673561373">(+216) 73 561 373</a></p>
+        <p>📠 Fax : (+216) 73 561 374</p>
+        <p>✉️ Email : <a href="mailto:contact@piratefish.com.tn">contact@piratefish.com.tn</a></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="yearSpan">2026</span> Pirate Fish Aquaculture (www.piratefish.com.tn) — Tous droits réservés.</span>
+      <span>We Export Fresh • Pêché, trié et livré le jour même 7j/7.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
